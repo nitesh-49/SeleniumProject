@@ -4,7 +4,7 @@
     <property name="java.specification.version" value="17"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
-    <property name="java.class.path" value="C:\Users\Nitesh\eclipse-workspace\SeleniumProject\target\test-classes;C:\Users\Nitesh\eclipse-workspace\SeleniumProject\target\classes;C:\Users\Nitesh\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\Nitesh\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Nitesh\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\Nitesh\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="java.class.path" value="C:\Users\Nitesh\git\repository3\SeleniumProject\target\test-classes;C:\Users\Nitesh\git\repository3\SeleniumProject\target\classes;C:\Users\Nitesh\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\Nitesh\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Nitesh\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\Nitesh\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
     <property name="java.vm.vendor" value="Microsoft"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
@@ -15,9 +15,9 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Microsoft\jdk-17.0.10.7-hotspot\bin"/>
-    <property name="sun.java.command" value="C:\Users\Nitesh\AppData\Local\Temp\surefire7773739533633990662\surefirebooter-20250825125509484_3.jar C:\Users\Nitesh\AppData\Local\Temp\surefire7773739533633990662 2025-08-25T12-55-09_168-jvmRun1 surefire-20250825125509484_1tmp surefire_0-20250825125509484_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\Nitesh\AppData\Local\Temp\surefire7816504174216946884\surefirebooter-20250826093457148_3.jar C:\Users\Nitesh\AppData\Local\Temp\surefire7816504174216946884 2025-08-26T09-34-56_678-jvmRun1 surefire-20250826093457148_1tmp surefire_0-20250826093457148_2tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="surefire.test.class.path" value="C:\Users\Nitesh\eclipse-workspace\SeleniumProject\target\test-classes;C:\Users\Nitesh\eclipse-workspace\SeleniumProject\target\classes;C:\Users\Nitesh\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\Nitesh\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Nitesh\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\Nitesh\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="surefire.test.class.path" value="C:\Users\Nitesh\git\repository3\SeleniumProject\target\test-classes;C:\Users\Nitesh\git\repository3\SeleniumProject\target\classes;C:\Users\Nitesh\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\Nitesh\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Nitesh\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\Nitesh\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\Nitesh"/>
     <property name="user.language" value="en"/>
@@ -25,12 +25,12 @@
     <property name="java.version.date" value="2024-01-16"/>
     <property name="java.home" value="C:\Program Files\Microsoft\jdk-17.0.10.7-hotspot"/>
     <property name="file.separator" value="\"/>
-    <property name="basedir" value="C:\Users\Nitesh\eclipse-workspace\SeleniumProject"/>
+    <property name="basedir" value="C:\Users\Nitesh\git\repository3\SeleniumProject"/>
     <property name="java.vm.compressedOopsMode" value="32-bit"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\Nitesh\AppData\Local\Temp\surefire7773739533633990662\surefirebooter-20250825125509484_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\Nitesh\AppData\Local\Temp\surefire7816504174216946884\surefirebooter-20250826093457148_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.10+7-LTS"/>
@@ -45,19 +45,19 @@
     <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
     <property name="java.io.tmpdir" value="C:\Users\Nitesh\AppData\Local\Temp\"/>
     <property name="java.version" value="17.0.10"/>
-    <property name="user.dir" value="C:\Users\Nitesh\eclipse-workspace\SeleniumProject"/>
+    <property name="user.dir" value="C:\Users\Nitesh\git\repository3\SeleniumProject"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Microsoft\jdk-17.0.10.7-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\oracle\product\10.2.0\db_1\bin;C:\Program Files\Microsoft\jdk-17.0.10.7-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Program Files\nodejs\;C:\Users\Nitesh\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\apache-maven-3.9.11\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Nitesh\AppData\Local\Microsoft\WindowsApps;C:\Users\Nitesh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Nitesh\AppData\Roaming\npm;."/>
+    <property name="java.library.path" value="C:\Program Files\Microsoft\jdk-17.0.10.7-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\oracle\product\10.2.0\db_1\bin;C:\Program Files\Microsoft\jdk-17.0.10.7-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Program Files\nodejs\;C:\Users\Nitesh\AppData\Local\Android\Sdk\platform-tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\apache-maven-3.9.11\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Nitesh\AppData\Local\Microsoft\WindowsApps;C:\Users\Nitesh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Nitesh\AppData\Roaming\npm;C:\Users\Nitesh\AppData\Local\GitHubDesktop\bin;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="java.vendor" value="Microsoft"/>
     <property name="java.vm.version" value="17.0.10+7-LTS"/>
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="createContactTest" classname="pac1.ContactTest" time="0.022">
+  <testcase name="createContactTest" classname="pac1.ContactTest" time="0.018">
     <system-out><![CDATA[http://localhost:8080
 firefox
 admin
@@ -69,15 +69,15 @@ SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ]]></system-err>
   </testcase>
-  <testcase name="modifyContactTest" classname="pac1.ContactTest" time="0.003">
+  <testcase name="modifyContactTest" classname="pac1.ContactTest" time="0.011">
     <system-out><![CDATA[execute modifyContactTest
 ]]></system-out>
   </testcase>
-  <testcase name="createOrgTest" classname="pac2.OrgTest" time="0.005">
+  <testcase name="createOrgTest" classname="pac2.OrgTest" time="0.003">
     <system-out><![CDATA[execute createOrgTest
 ]]></system-out>
   </testcase>
-  <testcase name="modifyOrgTest" classname="pac2.OrgTest" time="0.003">
+  <testcase name="modifyOrgTest" classname="pac2.OrgTest" time="0.004">
     <system-out><![CDATA[execute modifyOrgTest
 ]]></system-out>
   </testcase>
